@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="266" viewBox="0 0 780 266">
+<style>text{font-family:Arial, Helvetica, sans-serif;dominant-baseline:auto} .mono{font-family:Consolas, Menlo, monospace}</style>
+<rect x="0" y="0" width="780" height="266" rx="0" fill="#FFFFFF"/>
+<rect x="20.00" y="6.00" width="13.00" height="13.00" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="38.00" y="17.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">with Kalman filter</text>
+<rect x="172.80" y="6.00" width="13.00" height="13.00" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="190.80" y="17.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">without filter</text>
+<text x="143.33" y="56.00" font-size="12" font-weight="700" fill="#17212B" text-anchor="middle">Position error (m)</text>
+<line x1="30.00" y1="216.00" x2="256.67" y2="216.00" stroke="#DCE4EC" stroke-width="1.00" stroke-linecap="round" opacity="1.000"/>
+<rect x="32.11" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="46.11" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.00</text>
+<rect x="62.11" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="76.11" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.01</text>
+<text x="61.11" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0 m</text>
+<rect x="114.33" y="207.65" width="28.00" height="8.35" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="128.33" y="203.65" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.09</text>
+<rect x="144.33" y="156.72" width="28.00" height="59.28" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="158.33" y="152.72" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.63</text>
+<text x="143.33" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0.5 m</text>
+<rect x="196.56" y="204.09" width="28.00" height="11.91" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="210.56" y="200.09" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.13</text>
+<rect x="226.56" y="97.82" width="28.00" height="118.18" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="240.56" y="93.82" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">1.26</text>
+<text x="225.56" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">1.0 m</text>
+<text x="143.33" y="252.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">GPS noise</text>
+<text x="390.00" y="56.00" font-size="12" font-weight="700" fill="#17212B" text-anchor="middle">Measurements at the wrong location (%)</text>
+<line x1="276.67" y1="216.00" x2="503.33" y2="216.00" stroke="#DCE4EC" stroke-width="1.00" stroke-linecap="round" opacity="1.000"/>
+<rect x="278.78" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="292.78" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="308.78" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="322.78" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<text x="307.78" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0 m</text>
+<rect x="361.00" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="375.00" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="391.00" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="405.00" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0.1</text>
+<text x="390.00" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0.5 m</text>
+<rect x="443.22" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="457.22" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="473.22" y="97.36" width="28.00" height="118.64" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="487.22" y="93.36" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">8.2</text>
+<text x="472.22" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">1.0 m</text>
+<text x="390.00" y="252.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">GPS noise</text>
+<text x="636.67" y="56.00" font-size="12" font-weight="700" fill="#17212B" text-anchor="middle">Episodes with a false alarm (of 20)</text>
+<line x1="523.33" y1="216.00" x2="750.00" y2="216.00" stroke="#DCE4EC" stroke-width="1.00" stroke-linecap="round" opacity="1.000"/>
+<rect x="525.44" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="539.44" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="555.44" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="569.44" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<text x="554.44" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0 m</text>
+<rect x="607.67" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="621.67" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="637.67" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="651.67" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<text x="636.67" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">0.5 m</text>
+<rect x="689.89" y="214.50" width="28.00" height="1.50" rx="0.00" fill="#0072B2" stroke="none" opacity="1.000"/>
+<text x="703.89" y="210.50" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">0</text>
+<rect x="719.89" y="97.74" width="28.00" height="118.26" rx="0.00" fill="#D55E00" stroke="none" opacity="1.000"/>
+<text x="733.89" y="93.74" font-size="10.5" font-weight="500" fill="#17212B" text-anchor="middle">4</text>
+<text x="718.89" y="233.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">1.0 m</text>
+<text x="636.67" y="252.00" font-size="11.5" font-weight="500" fill="#5D6977" text-anchor="middle">GPS noise</text>
+</svg>

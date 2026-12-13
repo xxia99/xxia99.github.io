@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<style>text{font-family:Arial, Helvetica, sans-serif;dominant-baseline:auto} .mono{font-family:Consolas, Menlo, monospace}</style>
+<rect x="0" y="0" width="820" height="300" rx="0" fill="#FFFFFF"/>
+<defs><marker id="ah" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#6B7785"/></marker></defs>
+<rect x="40.00" y="18.00" width="520.00" height="46.00" rx="7.00" fill="#1F4E79" stroke="#1F4E79" opacity="1.000"/>
+<text x="300.00" y="45.50" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Dispatcher: Ours or a baseline policy</text>
+<rect x="40.00" y="122.00" width="150.00" height="52.00" rx="7.00" fill="#2E75B6" stroke="#2E75B6" opacity="1.000"/>
+<text x="115.00" y="152.50" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cascaded PID</text>
+<rect x="225.00" y="122.00" width="150.00" height="52.00" rx="7.00" fill="#FFFFFF" stroke="#6B7785" opacity="1.000"/>
+<text x="300.00" y="152.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">Mavic 2 Pro</text>
+<rect x="410.00" y="122.00" width="150.00" height="52.00" rx="7.00" fill="#FFF2CC" stroke="#BF9000" opacity="1.000"/>
+<text x="485.00" y="144.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">Camera</text>
+<text x="485.00" y="160.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">measurement</text>
+<rect x="225.00" y="226.00" width="150.00" height="52.00" rx="7.00" fill="#DCE9F5" stroke="#2E75B6" opacity="1.000"/>
+<text x="300.00" y="256.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">Kalman filter</text>
+<rect x="410.00" y="226.00" width="150.00" height="52.00" rx="7.00" fill="#FFF2CC" stroke="#BF9000" opacity="1.000"/>
+<text x="485.00" y="248.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">Local statistics</text>
+<text x="485.00" y="264.50" font-size="13" font-weight="600" fill="#17212B" text-anchor="middle">and alarm</text>
+<path d="M115,64 L115,121" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="123.00" y="96.00" font-size="12" font-weight="500" fill="#5D6977" text-anchor="start">target locations</text>
+<path d="M190,148 L224,148" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M375,148 L409,148" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M300,174 L300,225" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="308.00" y="204.00" font-size="12" font-weight="500" fill="#5D6977" text-anchor="start">noisy GPS</text>
+<path d="M225,252 L115,252 L115,175" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="40.00" y="272.00" font-size="12" font-weight="500" fill="#5D6977" text-anchor="start">position estimate</text>
+<path d="M375,240 L392,240 L392,166 L409,166" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)" stroke-dasharray="5 4"/>
+<path d="M485,174 L485,225" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="493.00" y="204.00" font-size="12" font-weight="500" fill="#5D6977" text-anchor="start">measurement</text>
+<path d="M560,252 L590,252 L590,41 L561,41" fill="none" stroke="#6B7785" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="486.00" y="96.00" font-size="12" font-weight="500" fill="#5D6977" text-anchor="start">local statistics</text>
+<text x="628.00" y="34.00" font-size="13" font-weight="700" fill="#1F4E79" text-anchor="start">Planning</text>
+<text x="628.00" y="51.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">where each UAV goes next</text>
+<text x="628.00" y="86.00" font-size="13" font-weight="700" fill="#2E75B6" text-anchor="start">Control</text>
+<text x="628.00" y="103.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">fly to the assigned location</text>
+<text x="628.00" y="138.00" font-size="13" font-weight="700" fill="#2E75B6" text-anchor="start">Estimation</text>
+<text x="628.00" y="155.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">filter the noisy GPS</text>
+<text x="628.00" y="190.00" font-size="13" font-weight="700" fill="#BF9000" text-anchor="start">Perception</text>
+<text x="628.00" y="207.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">measure the assigned location</text>
+<text x="628.00" y="242.00" font-size="13" font-weight="700" fill="#BF9000" text-anchor="start">Detection</text>
+<text x="628.00" y="259.00" font-size="12" font-weight="500" fill="#17212B" text-anchor="start">accumulate evidence and alarm</text>
+</svg>

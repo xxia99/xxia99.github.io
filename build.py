@@ -370,7 +370,9 @@ def _bcard(i,t):
 proj+=('<h2><span><b>Research projects:</b> reliable AI for decision-making in budgeted systems</span></h2><div class="bento">'
   '<div class="bcol"><div class="bbar">Representation and prediction</div><div class="brow" style="--n:1">'+_bcard(1,THEMES[0])+'</div></div>'
   '<div class="bcol"><div class="bbar">AI-driven decision-making</div><div class="brow" style="--n:3">'+"".join(_bcard(i+2,t) for i,t in enumerate(THEMES[1:]))+'</div></div></div>')
-MINIS=[("Energy system scenario generation","DCGAN, Wasserstein GAN","https://github.com/xxia99/DCGAN-for-Scenario-Generation",
+MINIS=[("Multi-drone dispatch for anomaly detection in Webots","Webots, cascaded PID control, Kalman filter, DispatchPPO","project-webots.html",
+        dict(video="images/video/webots_demo.mp4",poster="images/video/webots_demo_poster.jpg",cap="Five UAVs dispatched in Webots, with the detection statistic, the PID tracking and the Kalman filter estimate")),
+       ("Energy system scenario generation","DCGAN, Wasserstein GAN","https://github.com/xxia99/DCGAN-for-Scenario-Generation",
         dict(video="images/mini/gan_training.mp4",poster="images/mini/gan_training.jpg",cap="Generated daily scenarios during training")),
        ("Patient outcome prediction from text","Tabular-to-text conversion, BERT embeddings, MLP classifier","https://github.com/xxia99/Text-Classification",
         dict(image="images/mini/text_curves.png",cap="Training loss with and without a pretrained embedding layer")),
@@ -382,9 +384,9 @@ def _mini(n,d,u,m):
         cov='<a class="cover contain" href="%s" data-lb="%s" data-video="%s"><video src="%s" poster="%s" muted loop playsinline autoplay preload="auto"></video></a>'%(m["poster"],m["cap"],_hd(m["video"]),m["video"],m["poster"])
     elif m:
         cov='<a class="cover contain" href="%s" data-lb="%s"><img src="%s" alt="%s" loading="lazy"></a>'%(m["image"],m["cap"],m["image"],m["cap"])
-    t='<a href="%s" target="_blank" rel="noopener">%s</a>'%(u,n) if u else n
+    t=('<a href="%s"%s>%s</a>'%(u,' target="_blank" rel="noopener"' if u.startswith("http") else "",n)) if u else n
     return '<div class="pcard mini">%s<div class="b"><h3>%s</h3>%s</div></div>'%(cov,t,_chips(d))
-proj+='<h2><b>Mini projects</b></h2><div class="pgrid three">'+"".join(_mini(*x) for x in MINIS)+'</div></section>'
+proj+='<h2><b>Mini projects</b></h2><div class="pgrid three four">'+"".join(_mini(*x) for x in MINIS)+'</div></section>'
 open(os.path.join(ROOT,"projects.html"),"w").write(shell("Projects - Xin Xia",proj,"projects"))
 for ti,t in enumerate(THEMES):
     body='<section><p class="back"><a href="projects.html">&larr; All projects</a></p><h1 class="ph">%s</h1>'%t["title"]
@@ -922,6 +924,12 @@ for fn,sec in [("news.html","news"),("cv.html","experience")]:
 print("built index.html, publications.html and projects.html with",len(PUBS),"publications")
 
 # ---------------------------------------------------------------- design checks (see project design rules)
+def project_webots():
+    """Course project page: the body is kept in data/webots/body.html and uses the components of the paper pages."""
+    b=open(os.path.join(ROOT,"data","webots","body.html")).read()
+    b=re.sub(r'(<h(1)[^>]*>)(.*?)(</h\2>)',lambda m:m.group(1)+re.sub(r'(?<![\w<&/-])([A-Za-z]+(?:-[A-Za-z]+)+)',r'<span class="nb">\1</span>',m.group(3))+m.group(4),b,flags=re.S)
+    open(os.path.join(ROOT,"project-webots.html"),"w").write(shell("Learned Multi-Drone Dispatch for Anomaly Detection in Webots - Xin Xia",b,"projects"))
+project_webots()
 def check_design():
     """Fail the build on: figures with transparency or SVG masks/filters; long dashes in generated pages."""
     import glob
